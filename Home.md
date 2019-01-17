@@ -8,7 +8,7 @@ Welcome to the letecode wiki!
 
 [letecode](https://leetcode.com/problemset/all/)
 
-- algorithm
+- [algorithm](https://github.com/small-Teenager/letecode/tree/master/src/main/java/algorithm)
     - tree
     - stack
     - backtracking
@@ -16,7 +16,7 @@ Welcome to the letecode wiki!
     - sort
     - math
     - array
-- shell
-- datebase
+- [shell](https://github.com/small-Teenager/letecode/tree/master/src/main/java/shell)
+- [database](https://github.com/small-Teenager/letecode/tree/master/src/main/java/database)
     - mysql
 
