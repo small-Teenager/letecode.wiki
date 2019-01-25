@@ -16,6 +16,7 @@ Welcome to the letecode wiki!
     - sort
     - math
     - array
+    - recursion
 - [shell](https://github.com/small-Teenager/letecode/tree/master/src/main/java/shell)
 - [database](https://github.com/small-Teenager/letecode/tree/master/src/main/java/database)
     - mysql
